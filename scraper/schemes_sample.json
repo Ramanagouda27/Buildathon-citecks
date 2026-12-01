@@ -1,0 +1,402 @@
+[
+  {
+    "id": "-qH-F5gBXu-iUKXqVng1",
+    "slug": "ira-wrflsncs",
+    "name": "\"Immediate Relief Assistance\" under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\"",
+    "shortTitle": "IRA-WRFLSNCS",
+    "description": "The scheme \"Immediate Relief Assistance\" under \"Welfare and Relief for Fishermen During Lean Seasons and Natural Calamities Scheme\" is introduced to extend financial assistance to the fishermen's families to compensate for the loss due to the missing breadwinner and to support them financially.",
+    "level": "State",
+    "schemeFor": "Family",
+    "schemeCategory": [
+      "Agriculture,Rural & Environment",
+      "Social welfare & Empowerment"
+    ],
+    "beneficiaryState": [
+      "Puducherry"
+    ],
+    "tags": [
+      "Missing",
+      "Fisherman",
+      "Relief",
+      "Financial Assistance",
+      "Family"
+    ],
+    "closeDate": null,
+    "priority": 2,
+    "benefitAmount": "₹ 1,00,000,",
+    "benefitType": "₹ 1,00,000, in two installments of ₹ 50,000 each, as immediate relief assistance for the family (legal heir) of the missing fisherman.\n\nDisbursal\nInitially, 50% will be extended within 3 months from the date of receipt of the application from the family (legal heir).\nThe family (legal heir) should approach this department for the release of the balance 50% of the relief which will be deposited in the bank in a joint account in the name of kin (legal heir) and the competent authority concerned.\nIf no further information is received about the missing person, the balance amount will be released in favour of the next of kin (legal heir), after the prescribed period of 9 months from the date of release of 1st part of lump sum.\n*In case of the return of the missing fishermen, the amount extended as compensation either ₹ 50,000 or ₹ 1,00,000 as the case may be, will be recovered by invoking an insurance bond.",
+    "minAge": 18,
+    "maxAge": 60,
+    "gender": null,
+    "maxIncome": null,
+    "eligibleCategories": [],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": null,
+    "targetEducationLevel": "ITI",
+    "officialWebsite": "https://www.digitalindia.gov.in/",
+    "helpline": null,
+    "active": null
+  },
+  {
+    "id": "Qxd9MJgB5uF80_MGVZQ6",
+    "slug": "lbssk-spuct",
+    "name": "Loan based Scheme for Pay and Use Community Toilets",
+    "shortTitle": "LBSFPAUCT",
+    "description": "The “Pay and Use” Community Toilets Scheme under Swachhta Udyami Yojana by NSKFDC offers concessional loans to Safai Karamcharis and their dependents for setting up public toilet units, promoting sanitation, livelihood, and dignity.",
+    "level": "Central",
+    "schemeFor": null,
+    "schemeCategory": [
+      "Banking,Financial Services and Insurance",
+      "Social welfare & Empowerment",
+      "Utility & Sanitation"
+    ],
+    "beneficiaryState": [
+      "All"
+    ],
+    "tags": [
+      "Pay And Use Toilets",
+      "Toilet Construction Loan",
+      "Safai Karamchari"
+    ],
+    "closeDate": null,
+    "priority": null,
+    "benefitAmount": "s,",
+    "benefitType": null,
+    "minAge": null,
+    "maxAge": null,
+    "gender": null,
+    "maxIncome": null,
+    "eligibleCategories": [],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": null,
+    "targetEducationLevel": null,
+    "officialWebsite": null,
+    "helpline": null,
+    "active": null
+  },
+  {
+    "id": "AcaVOZkB0AGc0F0iaDmr",
+    "slug": "ilshrwcd",
+    "name": "Individual loaning scheme: Haryana Women Development Corporation",
+    "shortTitle": "ILSHRWCD",
+    "description": "The scheme aims to provide financial assistance to women for economically viable projects. Through this scheme, subsidies and loans are provided to eligible women for projects costing.",
+    "level": "State",
+    "schemeFor": "Individual",
+    "schemeCategory": [
+      "Women and Child",
+      "Banking,Financial Services and Insurance"
+    ],
+    "beneficiaryState": [
+      "Haryana"
+    ],
+    "tags": [
+      "Women",
+      "Project",
+      "Subsidy",
+      "Loan"
+    ],
+    "closeDate": null,
+    "priority": 1,
+    "benefitAmount": "s\n1",
+    "benefitType": "1. Financial Assistance: For economically viable projects, the total cost of which should not exceed ₹1,50,000/-.\n2. Subsidy:\n25% (subject to a maximum of ₹10,000/-) for other categories.\n25% (subject to a maximum of ₹25,000/-) for Scheduled Caste (SC) Categories.\nEarlier, the subsidy was only 10% (subject to a maximum of ₹5,000/-) for all categories.\n3. Beneficiary Share: 10% of the project cost.\n4. Balance Loan Amount: Provided by commercial/nationalised banks.",
+    "minAge": 18,
+    "maxAge": 60,
+    "gender": null,
+    "maxIncome": 150000,
+    "eligibleCategories": [
+      "SC"
+    ],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": null,
+    "targetEducationLevel": "ITI",
+    "officialWebsite": "https://www.digitalindia.gov.in/",
+    "helpline": "0172-3968400",
+    "active": null
+  },
+  {
+    "id": "MsbbF5gB0AGc0F0iXTfk",
+    "slug": "pmsfbcs",
+    "name": "Pre-Matric Scholarship for Backward Class Students",
+    "shortTitle": "PMSFBCS",
+    "description": "The scheme \"Pre-Matric Scholarship for Backward Class Students\" aims to provide financial assistance to backward class students studying at the pre-matriculation level in India. Monthly scholarships of varying amounts are provided to eligible students.",
+    "level": "State",
+    "schemeFor": "Individual",
+    "schemeCategory": [
+      "Education & Learning"
+    ],
+    "beneficiaryState": [
+      "Madhya Pradesh"
+    ],
+    "tags": [
+      "Financial Assistance",
+      "Backward Class",
+      "Student",
+      "Education",
+      "School"
+    ],
+    "closeDate": null,
+    "priority": 1,
+    "benefitAmount": "s 6",
+    "benefitType": "Classes 6th to 8th\nBoys: ₹20/- per month\nGirls: ₹30/- per month\nClasses 9th to 10th\nBoys: ₹30/- per month\nGirls: ₹40/- per month\nNOTE: The scheme is individual in nature, covering all of Madhya Pradesh. Scholarships are awarded for 10 months annually and paid in one installment on 30th September.",
+    "minAge": 2026,
+    "maxAge": 4,
+    "gender": null,
+    "maxIncome": 10,
+    "eligibleCategories": [],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": "Land Ownership Proof (Showing Less Than 10 Acre",
+    "targetEducationLevel": "SECONDARY",
+    "officialWebsite": "https://www.digitalindia.gov.in/",
+    "helpline": null,
+    "active": null
+  },
+  {
+    "id": "X6E9GJgBXu-iUKXqEnln",
+    "slug": "wbistpais",
+    "name": "The West Bengal Incentive Scheme: Tourism Promotion Assistance in lieu of Interest Subsidy",
+    "shortTitle": "WBISTPAIS",
+    "description": "“Tourism Promotion Assistance in lieu of Interest Subsidy” incentive under the “The West Bengal Incentive Scheme” aims to provide Tourism Promotion Assistance for SGST irrespective of the location of the project, which will be in lieu of interest subsidy.",
+    "level": "State",
+    "schemeFor": "Infra",
+    "schemeCategory": [
+      "Business & Entrepreneurship"
+    ],
+    "beneficiaryState": [
+      "West Bengal"
+    ],
+    "tags": [
+      "Tourism",
+      "Tourism Promotion",
+      "Interest Subsidy",
+      "Entrepreneurship"
+    ],
+    "closeDate": null,
+    "priority": 3,
+    "benefitAmount": null,
+    "benefitType": null,
+    "minAge": null,
+    "maxAge": null,
+    "gender": null,
+    "maxIncome": null,
+    "eligibleCategories": [],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": null,
+    "targetEducationLevel": null,
+    "officialWebsite": null,
+    "helpline": null,
+    "active": null
+  },
+  {
+    "id": "eMajNpgB0AGc0F0ikTg4",
+    "slug": "pi",
+    "name": "Pedalandariki Illu",
+    "shortTitle": "PI",
+    "description": "\"Pedalandariki Illu\" is a Housing Scheme by the Revenue Department, Govt. of Andhra Pradesh. 25 lakh House Site Pattas have been announced for distribution to all the eligible beneficiaries residing in Rural & Urban areas on Saturation MoSaturation Mode irrespective of Caste, Creed, or Religion.",
+    "level": "State",
+    "schemeFor": "Family",
+    "schemeCategory": [
+      "Housing & Shelter"
+    ],
+    "beneficiaryState": [
+      "Andhra Pradesh"
+    ],
+    "tags": [
+      "Housing",
+      "Below Poverty Line",
+      "Welfare"
+    ],
+    "closeDate": null,
+    "priority": 2,
+    "benefitAmount": ". 25",
+    "benefitType": "Rural Area: \nOne House Site Patta shall be issued for an extent of 1.5 Cents to an eligible household in the name of the woman beneficiary of the house. The patta shall be handed over to the beneficiary on the day of Ugadi, 2020. \nThe Housing Department shall issue sanctions for the construction of Individual Housing Units to the eligible beneficiary under the available schemes in a phased manner. \n\nUrban Area: \nHousing Units shall be constructed following the G+3 pattern at the rate of about 100 units in an extent of Ac.1.00cts. \nHouse Site Patta shall be issued as an Undivided Land Share for an extent of about 1.0 Cent to an eligible beneficiary in the name of the woman of the house. The patta shall be handed over to the beneficiary on the day of Ugadi, 2020. \nHousing Units will be constructed and handed over to the beneficiaries by APTIDCO/ ULB/ other government agencies under available schemes.\n\nNOTE 1: House Site Pattas shall be issued with the conditions laid down in BSO-21 & in terms of the Andhra Pradesh Assigned Lands (Prohibition of Transfer) Act, 1977 (As amended from time to time).\nNOTE 2: All individual plots shall be given a Unique Number similar to the 11-digit Bhoodhar Number.",
+    "minAge": 1,
+    "maxAge": 21,
+    "gender": null,
+    "maxIncome": 300000,
+    "eligibleCategories": [],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": "Land or 5.00 acre",
+    "targetEducationLevel": "ITI",
+    "officialWebsite": "https://www.digitalindia.gov.in/",
+    "helpline": null,
+    "active": null
+  },
+  {
+    "id": "HKFjXJkBXu-iUKXqHHpp",
+    "slug": "shrestha-m1-ssbcprs",
+    "name": "Scheme For Residential Education For Students in High Schools in Targeted Areas (SHRESHTA): Mode 1 - SHRESHTA Schools (Best CBSE Private Residential Schools)",
+    "shortTitle": "SHRESTHA-M1-SSBCPRS",
+    "description": "The scheme aims to provide access to high quality education to students from Scheduled Caste communities in best private residential schools. It provides scholarships and bridge courses to meritorious Scheduled Caste students selected through national entrance test.",
+    "level": "Central",
+    "schemeFor": "Individual",
+    "schemeCategory": [
+      "Social welfare & Empowerment",
+      "Education & Learning"
+    ],
+    "beneficiaryState": [
+      "All"
+    ],
+    "tags": [
+      "School",
+      "Student",
+      "Scholarship",
+      "Education",
+      "Tuition"
+    ],
+    "closeDate": null,
+    "priority": 1,
+    "benefitAmount": "s,",
+    "benefitType": "Scholarship Coverage\nSchool fee including tuition fee and hostel fee including mess charges as per following limits:\nClass 9th: ₹1,00,000/- per student per annum.\nClass 10th: ₹1,10,000/- per student per annum.\nClass 11th: ₹1,25,000/- per student per annum.\nClass 12th: ₹1,35,000/- per student per annum.\nBridge Course Support\nUp to 10% of annual fee provided separately for bridge course extending up to 3 months.\nMode of Disbursement\nDirect transfer to school accounts through e-Anudaan portal.\nWithin 30 days from date of confirmation of admission on Information Technology portal.\nAdditional \nAutomatic Progression: Students admitted in Class 9 or 11 shall automatically be funded for next classes till they complete 12th class.\nBridge Course: Conducted outside school hours covering academic topics and personality development.\nCounsellor Support: Schools designate one teacher as counsellor to resolve difficulties faced by students.\nFuture Connectivity: Students may be connected to Post Matric Scholarship Scheme or Top-Class Education Scheme for further studies.\n*The applicant must pass the exams of the previous class to continue receiving funding for subsequent years.\n*The applicant must maintain enrollment in the assigned SHRESHTA school.\n*If student leaves after admission and payment of fee, it must be brought to notice of Central Government immediately and fees paid should be refunded to Consolidated Fund of India.",
+    "minAge": 1,
+    "maxAge": 2,
+    "gender": null,
+    "maxIncome": 250000,
+    "eligibleCategories": [
+      "SC"
+    ],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": null,
+    "targetEducationLevel": "HSC",
+    "officialWebsite": "https://www.digitalindia.gov.in/",
+    "helpline": null,
+    "active": null
+  },
+  {
+    "id": "TxezF5gB5uF80_MGII-P",
+    "slug": "sfava",
+    "name": "Scheme For Financial Assistance For Veteran Artists",
+    "shortTitle": "Sfava",
+    "description": "A pension scheme by MoC improves the financial and socio-economic status of the old artists and scholars who have contributed significantly in their specialized fields. Still, due to old age, they have to lead a miserable life or are in penury condition.",
+    "level": "Central",
+    "schemeFor": "Individual",
+    "schemeCategory": [
+      "Sports & Culture",
+      "Social welfare & Empowerment"
+    ],
+    "beneficiaryState": [
+      "All"
+    ],
+    "tags": [
+      "Artists",
+      "Pension",
+      "Veteran",
+      "Culture",
+      "Senior Citizen",
+      "Financial Assistance"
+    ],
+    "closeDate": null,
+    "priority": 1,
+    "benefitAmount": "s,",
+    "benefitType": "Under the scheme, a total allowance of ₹6000/- per month will be given to an eligible beneficiary.\nIn case of the death of a beneficiary getting an artist pension, the financial assistance may be transferred, at the discretion of the Central Government, in the name of the spouse of the beneficiary till life.\nNote 01: The monthly allowance contributed by the State Government/UT Administration concerned shall be at least ₹500/- per month per beneficiary.\nNote 02: The monthly allowance contributed by the Central Government shall not exceed ₹5500/- per month per beneficiary.\nNote 03: Out of ₹6000/-, the monthly contribution of allowance of the Central Government will be less than the extent of the monthly contribution of allowance being provided to the applicant by the State Government/UT Administration.\nNote 04: If State Government is already providing ₹1000/- per month pension to an artiste recommended to get financial assistance from the Central Government under this Scheme, in that case, the contribution of the Central Government would be only ₹5000/- per month.\nNote 05: In respect of State Govt./UT Administration where there is no provision for an Artist's Pension, ₹6000/- per month will be paid as an Artist Pension by the Central Government.\nNote 06: In case of the death of a beneficiary, a request application should be received in the Ministry of Culture from the spouse along with the relevant documents within the period of one year from the date of death of the beneficiary artist. After the period of one year, the claim for the transfer of pension in the name of the spouse will stand forfeited and no request in this regard shall be entertained.",
+    "minAge": 1961,
+    "maxAge": 6000,
+    "gender": null,
+    "maxIncome": 4000,
+    "eligibleCategories": [],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": null,
+    "targetEducationLevel": "SECONDARY",
+    "officialWebsite": "https://www.digitalindia.gov.in/",
+    "helpline": null,
+    "active": null
+  },
+  {
+    "id": "6cc9vp0B0AGc0F0ieQ1r",
+    "slug": "sasjfopfc",
+    "name": "Scheme For Award Of Senior/Junior Fellowships To Outstanding Persons In The Fields Of Culture",
+    "shortTitle": "SASJFOPFC",
+    "description": "The scheme “Scheme for Award of Senior/Junior Fellowships to Outstanding Persons in the Fields of Culture” was launched by the Ministry of Culture, Government of India.",
+    "level": "Central",
+    "schemeFor": "Individual",
+    "schemeCategory": [
+      "Sports & Culture"
+    ],
+    "beneficiaryState": [
+      "All"
+    ],
+    "tags": [
+      "Fellowship",
+      "Culture",
+      "Arts",
+      "Junior Fellows",
+      "Senior Fellows"
+    ],
+    "closeDate": null,
+    "priority": 1,
+    "benefitAmount": "s,",
+    "benefitType": "The number of fellowships will be up to 400 each year. These are of two types, namely, senior and junior fellowships. \nSenior Fellowship:\nNumber of fellowships: 200\nMonthly amount: ₹20,000\nAge group: Above 40 years\nJunior Fellowship:\nNumber of fellowships: 200\nMonthly amount: ₹10,000\nAge group: 25–40 years\nAge is calculated as on 1st April of the given year\nPublishing Grant\nIn addition, there could be a one time grant up to maximum of ₹20,000/- or 50% of the cost of the publication, whichever is less, for publication of selected Project documents. This will be restricted to 20% of the awardees.",
+    "minAge": 1,
+    "maxAge": 2,
+    "gender": null,
+    "maxIncome": null,
+    "eligibleCategories": [
+      "General"
+    ],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": null,
+    "targetEducationLevel": "GRADUATE",
+    "officialWebsite": "https://www.digitalindia.gov.in/",
+    "helpline": "011-24642133",
+    "active": null
+  },
+  {
+    "id": "5ca0F5gB0AGc0F0iEDNR",
+    "slug": "sadppfaa",
+    "name": "Scheme Of Assistance To Disabled Persons For Purchase/Fitting Of Aids/Appliances",
+    "shortTitle": "SADPPFAA",
+    "description": "The main objective of the Scheme is to assist needy disabled persons in procuring durable, sophisticated, scientifically manufactured, modern, standard aids and appliances that can promote their physical, social and psychological rehabilitation by reducing the effect of disabilities.",
+    "level": "Central",
+    "schemeFor": "Infra",
+    "schemeCategory": [
+      "Social welfare & Empowerment"
+    ],
+    "beneficiaryState": [
+      "All"
+    ],
+    "tags": [
+      "Aids And Appliances",
+      "Social Welfare",
+      "PwD",
+      "Person With Disability"
+    ],
+    "closeDate": null,
+    "priority": 3,
+    "benefitAmount": "s,",
+    "benefitType": "QUANTUM OF ASSISTANCE\n\n(i) For aids /appliances costing up to Rs. 15,000: Full financial assistance under the scheme.\n\n(ii) For aids /appliances costing between Rs. 15,001/- to Rs. 30000/-: Financial assistance up to Rs 15000/-\n\n(iii) Further, all expensive items costing above Rs. 30,001/, except Cochlear Implant and Motorized Tricycle, eligible for assistance under the scheme, subject to income ceiling, would be listed out. The government of India shall bear 50% of the cost of these items thus listed by the Committee and the remainder shall be contributed by either the State Govt. or the NGO or any other agency or by the beneficiary concerned subject to prior approval of the Ministry on case to case basis; limited to 20% of the Budget under the Scheme.\nNote: For providing modern assistive devices to all categories of PWDs, the items will be decided by Expert Committees constituted in the Department of Empowerment of Persons with Disabilities.\n\n(iv) Cochlear Implant and post-operative therapy and rehabilitation for children with Hearing Impairment with a ceiling of Rs. 7.00 lakh per unit (to be borne by the Government) in case of children with pre-lingual hearing loss between 1 to 5 years of age and Rs.6.00 Lakh in case of children with acquired hearing loss between 5 to 18 years. The financial support will cover the cost of the implant, surgery, therapy, mapping, travel, and pre-implant assessment in both cases.\n\nAli Yavar Jung National Institute of Speech & Hearing Disabilities (Divyangjan), (AYJNISHD) Mumbai, will be the nodal agency for Cochlear Implant Surgery. Surgery will be done at the hospitals empaneled by the Department of Empowerment of Persons with Disabilities. The Cochlear Implant devices will be procured by Artificial Limbs Manufacturing Corporation of India (ALIMCO), as per the specification recommended by the core committee.\n\nNote: Beneficiaries will be linked with Aadhar numbers. The amount of assistance will be as follows:-\na)    Total Income: Upto Rs. 22,500/- per month; Amount of Assistance: Full cost of aid/appliance \nb)    Total Income: Rs.22,501/- to Rs. 30,000/- per month; Amount of Assistance: 50% of the cost of aid/appliance\n\nTraveling Costs - \nTraveling Costs in terms of rail fare or bus fare would be admissible separately to the PwD and one escort fare, subject to a limit of Rs. 250/- per person, irrespective of the number of visits to the center and for attending the distribution camp for aids & assistive devices. The beneficiary should attend the Rehabilitation Centre nearest to his/her place of residence except in the North-Eastern Region where he may be allowed travel costs for traveling outside the Region till such facilities become available within the North-Eastern Region.\n\nBoarding and Lodging Expenses - \nBoarding and lodging expenses at the rate of Rs.100/- per day for a maximum duration of 15 days would be admissible, only for those patients whose total income is up to Rs.22,500/- per month and the same will be allowed to attendant/escort. Boarding and lodging expenses will be admissible for the following:-\ni. To attend the camp for receiving aids and assistive devices.\nii. Persons with Locomotor disability:\na. Corrective/reconstructive surgery\nb. Cases requiring stay for fitment of artificial limb/caliper\niii. Person with Hearing disability: Cases requiring stay for earmould fabrication/fitment Implementing agencies will, as far as possible, avail the facilities of boarding and lodging available in the Dharamshalas attached to Hospitals.\n\nTypes of Aids/Appliances\n\nThe following aids and appliances may be allowed for each type of disability. However, any other item as notified from time to time by the Department of Empowerment of Persons with Disabilities for the purpose will also be allowed.\n\nPERSONS WITH LOCOMOTOR DISABILITY\na) All prosthetic and orthotic devices, mobility aids, surgical foot wears, MCR chappals, and all types of devices for ADL (activity of daily living) as recommended by an expert committee from time to time.\n\nb) HIGH-END PROSTHESIS:-\nHigh-end Prosthesis (Below Knee, Above Knee, Below elbow, and Above elbow) to Persons with disabilities having 80% and above disability. The extent of the subsidy would be Rs.30,000/-.\n\nc) Motorized tricycles and Motorized wheelchairs for persons with severe locomotor disability, Stroke, Cerebral Palsy, Hemiplegia, and any other person with similar conditions, where either three/four limbs or one-half of the body are severely impaired. Persons with Disabilities 80% and above disability would be eligible for assistance with a Motorized tricycle and a Motorized wheelchair. The extent of the subsidy would be Rs.50,000/-. This will be provided to persons aged 16 years and above, once in five years. Persons with severe disabilities of 16 years and above age having mental impairment shall not be eligible for Motorized tricycles and wheelchairs since it puts them at risk of serious accident/physical harm. Within the maximum subsidy to be provided for the distribution of motorized tricycles, the year's specific limit would be decided by a Committee having representation of DEPWD, ALIMCO and if required, other concerned agencies.\n\nPERSONS WITH VISUAL DISABILITIES INCLUDING DEAF-BLIND AND WITH OTHER DISABILITIES.\na. Accessible Mobile Phone to visually impaired students aged 18 years and above, once in five years, and Laptop, Braille Note Taker and \nBrallier to school-going students with disability (class 10th and above), once in 10 years. However, the extent of financial support under the scheme would be in accordance with the provisions contained in para\u00027.0.\nb. Learning equipment. \nc. Communication equipment.\nd. Low vision aids.\ne. Special mobility aids for persons with visual disabilities with muscular dystrophy or cerebral palsy like adapted walkers.\nf. Any suitable aids & assistive devices as recommended by the Expert committee from time to time. \n\nPERSONS WITH HEARING DISABILITY\na. Various types of hearing aids, including BTE, etc.\nb. Educational kits.\nc. Assistive and Alarm devices.\nd. Any suitable aids & assistive devices as recommended by Expert Committee from time to time. \n\nPersons With Intellectual and Developmental Disabilities\na. Teaching and Learning Material (TLM) Kits.\nb. Multi Sensory Inclusive Education Development (MSIED) Kit.\nc. Any suitable device/kit/learning material as advised by Expert Committee from time to time.\n\nMULTIPLE DISABILITY\nAny suitable device as advised by Expert Committee from time to time. \n\nLEPROSY CURED PERSONS\ni. Assistive Daily Living Kits (ADL) for Leprosy cured persons.\nii. Any suitable device as advised by Expert Committee from time to time.\n\nNEW DISABILITIES ADDED IN THE RIGHTS OF PERSONS WITH DISABILITIES RPWD ACT, 2016\nAny suitable aids and assistive devices as may be specified by Expert Committee from time to time for new disabilities added in the PWD Act, 2016.\n\nPeriodic revision of aids/appliances\nThe list of assistive devices may be revised periodically by the Department of Empowerment of Persons with Disabilities (Divyangjan), without seeking the approval of the Expenditure Finance Committee/Cabinet Committee on Economic Affairs, within the financial ceiling prescribed by the Expert committee constituted in the Department. Department may also issue further guidelines in pursuance of the aims & objectives of the Scheme.",
+    "minAge": 20,
+    "maxAge": 7,
+    "gender": null,
+    "maxIncome": 30000,
+    "eligibleCategories": [
+      "SC",
+      "ST",
+      "OBC"
+    ],
+    "occupation": null,
+    "requiresBpl": null,
+    "requiresDisability": null,
+    "maxLandAllowed": null,
+    "targetEducationLevel": "SECONDARY",
+    "officialWebsite": "https://www.digitalindia.gov.in/",
+    "helpline": null,
+    "active": null
+  }
+]
